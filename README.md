@@ -45,7 +45,7 @@ helloagents-trip-planner/
 │   │   │   └── schemas.py
 │   │   └── config.py          # Configuration management
 │   ├── requirements.txt
-│   ├── .env.example
+│   ├── .env
 │   └── .gitignore
 ├── frontend/                   # Frontend application
 │   ├── src/
@@ -87,8 +87,7 @@ pip install -r requirements.txt
 
 4. Configure environment variables
 ```bash
-cp .env.example .env
-# Edit the .env file and fill in your API keys
+# Fill in your API keys in .env file
 ```
 
 5. Start the backend service

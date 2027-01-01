@@ -71,7 +71,7 @@ async def health_check():
     try:
         # Check whether the agent is available
         agent = get_trip_planner_agent()
-        
+
         return {
             "status": "healthy",
             "service": "trip-planner",
@@ -83,4 +83,3 @@ async def health_check():
             status_code=503,
             detail=f"Service unavailable: {str(e)}"
         )
-
